@@ -15,17 +15,17 @@ This mod is only compatible with the below Steam version of Lego Batman: The Vid
 - Mouse look and Arkham-style keyboard controls
 - Mouse for batarang reticle
 - Quick grapple: Press F to fire from any spot near the grapple point
-- Glide: Hold jump to glide with Batman, Batgirl or Robin in their default suit
+- Glide: Hold jump to glide with Batman, Batgirl or Robin while wearing their default suit
 - Glide Suit repurposed to enable flight
-- Updated vehicle handling for the Batmobile, Batboat and Batwing to work with the new camera mode
-- Save Game option in the pause menu, using the game's own auto save mechanic
+- Updated vehicle handling for the Batmobile, Batboat and Batwing to work with the mod's camera
+- Save Game option in the pause menu to auto save
 - Toggle Player 2 with F2
 - Updated Control Config menu and defaults
 - And much more
 
 ## Fixes
 - Borderless Window Mode
-- Alt+F4 now works to close the game
+- Alt+F4 to close the game
 
 ## Install
 Download the release, then copy `dinput8.dll`, `LegoArkham.ini` and the three `LegoArkham_glide_*.an3` clips next to `LEGOBatman.exe`. 
