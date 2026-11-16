@@ -28,7 +28,7 @@ This mod is only compatible with the below Steam version of Lego Batman: The Vid
 - Alt+F4 to close the game
 
 ## Install
-Download the release, then copy `dinput8.dll`, `LegoArkham.ini` and the three `LegoArkham_glide_*.an3` clips next to `LEGOBatman.exe`. 
+Download the release, then copy `dinput8.dll`, `LegoArkham.ini` and the `LegoArkham_glide_*.an3` clips next to `LEGOBatman.exe`. 
 Should work with either an extracted or unextracted game. 
 Settings can be configured in `LegoArkham.ini`.
 
