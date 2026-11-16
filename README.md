@@ -14,7 +14,7 @@ This mod is only compatible with the below Steam version of Lego Batman: The Vid
 - Third-person camera
 - Mouse look and Arkham-style keyboard controls
 - Mouse for batarang reticle
-- Quick grapple: Press F to fire from any spot near the grapple point
+- Quick grapple: Press F to fire from any spot near a grapple point
 - Glide: Hold jump to glide with Batman, Batgirl or Robin while wearing their default suit
 - Glide Suit repurposed to enable flight
 - Updated vehicle handling for the Batmobile, Batboat and Batwing to work with the mod's camera
