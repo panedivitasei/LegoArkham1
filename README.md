@@ -28,11 +28,11 @@ This mod is only compatible with the below Steam version of Lego Batman: The Vid
 - Alt+F4 to close the game
 
 ## Install
-Download the release and extract it next to `LEGOBatman.exe`: `dinput8.dll` goes beside the exe and the mod goes in `scripts`.
-Should work with either an extracted or unextracted game. 
-Settings can be configured in `scripts\LegoArkham.ini`.
+Download the release and extract it next to `LEGOBatman.exe`: `dinput8.dll` goes beside the exe and the mod files go in `scripts`.
 `dinput8.dll` is [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader), which loads `scripts\LegoArkham1.asi` and other `.asi` mods in that folder.
 Updating from 0.4.0 or older: You can delete the old `LegoArkham.ini` and `LegoArkham_glide_*.an3` files, since the mod now reads them from `scripts`.
+Should work with either an extracted or unextracted game. 
+Settings can be configured in `scripts\LegoArkham.ini`.
 
 ## Building
 Needs Visual Studio 2022 and CMake.
