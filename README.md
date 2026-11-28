@@ -31,10 +31,8 @@ This mod is only compatible with the below Steam version of Lego Batman: The Vid
 Download the release and extract it next to `LEGOBatman.exe`: `dinput8.dll` goes beside the exe and the mod goes in `scripts`.
 Should work with either an extracted or unextracted game. 
 Settings can be configured in `scripts\LegoArkham.ini`.
-
-`dinput8.dll` is [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader), which loads `scripts\LegoArkham1.asi` and any other `.asi` mods in that folder.
-
-Updating from 0.4.0 or older: delete the old `LegoArkham.ini` and `LegoArkham_glide_*.an3` next to the exe, since the mod now reads them from `scripts`.
+`dinput8.dll` is [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader), which loads `scripts\LegoArkham1.asi` and other `.asi` mods in that folder.
+Updating from 0.4.0 or older: You can delete the old `LegoArkham.ini` and `LegoArkham_glide_*.an3` files, since the mod now reads them from `scripts`.
 
 ## Building
 Needs Visual Studio 2022 and CMake.
@@ -43,6 +41,6 @@ Needs Visual Studio 2022 and CMake.
 cmake -B build -A Win32
 cmake --build build --config Release
 ```
-The build makes `LegoArkham1.asi`.
+
 ## Credits
 Thanks to [Bario](https://www.youtube.com/@BarioTheWeird) for the Batman, Batgirl, and Robin glide/cape animations. 
