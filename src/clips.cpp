@@ -149,6 +149,12 @@ std::string Lower(std::string s) {
 
 void Install(const std::string& ini) {
   std::string dir = ini.substr(0, ini.find_last_of('\\') + 1);
+  // The file layer takes names relative to the game folder, so a clip in a subfolder keeps that part.
+  std::string gameDir(MAX_PATH, '\0');
+  gameDir.resize(GetModuleFileNameA(nullptr, gameDir.data(), MAX_PATH));
+  gameDir.resize(gameDir.find_last_of('\\') + 1);
+  bool inGame = dir.size() > gameDir.size() && _strnicmp(dir.c_str(), gameDir.c_str(), gameDir.size()) == 0;
+  std::string sub = inGame ? dir.substr(gameDir.size()) : "";
   std::vector<char> section(4096);
   DWORD n = GetPrivateProfileSectionA("GlideClips", section.data(), static_cast<DWORD>(section.size()), ini.c_str());
   for (const char* line = section.data(); line < section.data() + n && *line; line += strlen(line) + 1) {
@@ -161,7 +167,7 @@ void Install(const std::string& ini) {
     if (name.empty() || file.empty()) continue;
     DWORD attributes = GetFileAttributesA((dir + file).c_str());
     if (attributes == INVALID_FILE_ATTRIBUTES || (attributes & FILE_ATTRIBUTE_DIRECTORY)) continue;
-    clips.push_back({"chars\\" + name + "\\glide_pc.an3", file, dir + file, {}});
+    clips.push_back({"chars\\" + name + "\\glide_pc.an3", sub + file, dir + file, {}});
     txts.push_back({"chars\\" + name + "\\" + name + ".txt", {}});
   }
   if (clips.empty()) return;
